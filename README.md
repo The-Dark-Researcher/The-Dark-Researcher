@@ -1,7 +1,5 @@
 Welcome to my corner of GitHub.
 
-Welcome to my corner of GitHub.
-
 I'm The Dark Researcher — an aspiring security researcher interested in understanding how hardware and software work beneath the surface, how vulnerabilities emerge, and how systems can be analysed, broken, and secured.
 
 My interests span embedded security, firmware analysis, reverse engineering, Android security, OS internals, low-level programming, and vulnerability research. I'm particularly fascinated by the relationship between hardware and software: how processors execute instructions, how operating systems manage resources, how firmware controls devices, and how weaknesses at any layer can expose an entire system.
